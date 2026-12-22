@@ -1,0 +1,1602 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CONNECT FLIGHTS offers medical travel enquiry assistance, travel coordination guidance and support for patients planning treatment abroad.">
+<title>Medical Travel Assistance | CONNECT FLIGHTS</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+:root {
+    --red: #D62832;
+    --dark-red: #B91F29;
+    --navy: #073247;
+    --blue: #155E85;
+    --light: #F5F8FB;
+    --white: #FFFFFF;
+    --text: #334155;
+    --muted: #64748B;
+    --border: #E2E8F0;
+    --shadow: 0 15px 40px rgba(7,50,71,.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: white;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+h1,h2,h3,h4 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--navy);
+    line-height: 1.25;
+}
+
+a { text-decoration: none; color: inherit; }
+
+button,input,select,textarea { font: inherit; }
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+.section { padding: 85px 0; }
+
+.section-heading {
+    max-width: 700px;
+    text-align: center;
+    margin: 0 auto 45px;
+}
+
+.section-heading span,
+.eyebrow {
+    color: var(--red);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    margin: 12px 0;
+}
+
+.section-heading p { color: var(--muted); }
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 23px;
+    border: none;
+    border-radius: 7px;
+    background: var(--red);
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: var(--dark-red);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--navy);
+}
+
+/* Top bar */
+
+.topbar {
+    background: var(--navy);
+    color: white;
+    padding: 8px 0;
+    font-size: 13px;
+}
+
+.topbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Header */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: white;
+    box-shadow: 0 3px 20px rgba(0,0,0,.06);
+}
+
+.navbar {
+    min-height: 105px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo img {
+    width: 290px;
+    height: 100px;
+    object-fit: contain;
+    object-position: left center;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--navy);
+    transition: .3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active { color: var(--red); }
+
+.nav-cta {
+    padding: 11px 17px;
+    background: var(--red);
+    color: white !important;
+    border-radius: 6px;
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: transparent;
+    color: var(--navy);
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(90deg,rgba(4,30,48,.94),rgba(4,30,48,.58)),
+        url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=2000&q=85')
+        center/cover;
+}
+
+.hero-content {
+    max-width: 720px;
+    position: relative;
+    z-index: 2;
+    padding: 95px 0;
+    animation: fadeUp 1s ease both;
+}
+
+.hero-label {
+    display: inline-block;
+    padding: 7px 15px;
+    background: rgba(255,255,255,.13);
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 30px;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: clamp(40px,6vw,65px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span { color: #FF6570; }
+
+.hero p {
+    max-width: 600px;
+    color: rgba(255,255,255,.86);
+    font-size: 16px;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.hero-decoration {
+    position: absolute;
+    color: rgba(255,255,255,.13);
+    font-size: 75px;
+    animation: float 5s ease-in-out infinite;
+}
+
+.hero-decoration.one { right: 12%; top: 20%; }
+.hero-decoration.two {
+    right: 30%;
+    bottom: 15%;
+    animation-delay: 1.5s;
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-18px); }
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Breadcrumb */
+
+.breadcrumb {
+    background: var(--light);
+    padding: 16px 0;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.breadcrumb a {
+    color: var(--red);
+    font-weight: 700;
+}
+
+/* Introduction */
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.intro-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.intro-content h2 {
+    font-size: 36px;
+    margin: 13px 0 20px;
+}
+
+.intro-content p {
+    color: var(--muted);
+    margin-bottom: 17px;
+}
+
+.check-list {
+    list-style: none;
+    margin: 22px 0;
+}
+
+.check-list li {
+    margin: 12px 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.check-list i {
+    color: var(--red);
+    margin-right: 9px;
+}
+
+/* Services */
+
+.services-section { background: var(--light); }
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 23px;
+}
+
+.service-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 30px;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow);
+    border-color: transparent;
+}
+
+.service-icon {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    background: #FFF0F1;
+    color: var(--red);
+    font-size: 24px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* India section */
+
+.india-section {
+    background: var(--navy);
+    color: white;
+}
+
+.india-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.india-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.india-content h2 {
+    color: white;
+    font-size: 36px;
+    margin: 13px 0 20px;
+}
+
+.india-content p {
+    color: rgba(255,255,255,.8);
+    margin-bottom: 17px;
+}
+
+.india-content .check-list li { color: white; }
+.india-content .check-list i { color: #FF7880; }
+
+/* Destinations */
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.destination-card {
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.destination-card:hover img { transform: scale(1.08); }
+
+.destination-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent,rgba(0,0,0,.82));
+}
+
+.destination-info {
+    position: absolute;
+    left: 22px;
+    bottom: 22px;
+    z-index: 2;
+}
+
+.destination-info h3 {
+    color: white;
+    font-size: 23px;
+}
+
+.destination-info p {
+    color: rgba(255,255,255,.85);
+    font-size: 13px;
+}
+
+/* Process */
+
+.process-section { background: var(--light); }
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.process-card {
+    background: white;
+    border-radius: 10px;
+    padding: 27px 20px;
+    text-align: center;
+}
+
+.process-number {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 17px;
+    background: var(--red);
+    color: white;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.process-card h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.process-card p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* Travel considerations */
+
+.travel-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.travel-panel {
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.travel-panel h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.travel-panel p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.travel-list {
+    list-style: none;
+}
+
+.travel-list li {
+    padding: 11px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+}
+
+.travel-list i {
+    color: var(--red);
+    margin-right: 9px;
+}
+
+/* Enquiry */
+
+.enquiry-section {
+    background: var(--navy);
+    color: white;
+}
+
+.enquiry-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.enquiry-content h2 {
+    color: white;
+    font-size: 36px;
+    margin: 13px 0 18px;
+}
+
+.enquiry-content p {
+    color: rgba(255,255,255,.8);
+    margin-bottom: 20px;
+}
+
+.enquiry-points {
+    list-style: none;
+    margin-top: 25px;
+}
+
+.enquiry-points li {
+    margin: 13px 0;
+    color: rgba(255,255,255,.9);
+    font-size: 14px;
+}
+
+.enquiry-points i {
+    color: #FF7880;
+    margin-right: 10px;
+}
+
+.enquiry-form {
+    padding: 32px;
+    background: white;
+    color: var(--text);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.enquiry-form h3 {
+    font-size: 22px;
+    margin-bottom: 22px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.field.full { grid-column: 1/-1; }
+
+.field label {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--navy);
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    outline: none;
+    color: var(--text);
+    background: white;
+}
+
+.field textarea {
+    min-height: 115px;
+    resize: vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: var(--blue);
+}
+
+.enquiry-form button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Important medical notice */
+
+.medical-notice {
+    margin-top: 30px;
+    padding: 23px;
+    border-radius: 8px;
+    background: #FFF7E8;
+    border-left: 5px solid #E5A12A;
+}
+
+.medical-notice h3 {
+    color: #80520B;
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.medical-notice p {
+    color: #795B2B;
+    font-size: 13px;
+}
+
+/* FAQ */
+
+.faq-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq-item { border-bottom: 1px solid var(--border); }
+
+.faq-question {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border: 0;
+    background: transparent;
+    color: var(--navy);
+    text-align: left;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 0 20px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.faq-item.active .faq-answer { display: block; }
+
+.faq-item.active .faq-question i { transform: rotate(180deg); }
+
+/* CTA */
+
+.cta {
+    background: linear-gradient(110deg,var(--red),var(--dark-red));
+    color: white;
+    text-align: center;
+    padding: 65px 0;
+}
+
+.cta h2 {
+    color: white;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.cta p {
+    color: rgba(255,255,255,.88);
+    margin-bottom: 24px;
+}
+
+.cta .btn {
+    background: white;
+    color: var(--red);
+}
+
+/* Footer */
+
+footer {
+    background: #041F2E;
+    color: white;
+    padding: 60px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 35px;
+    margin-bottom: 40px;
+}
+
+.footer-logo img {
+    width: 270px;
+    height: 105px;
+    object-fit: contain;
+    object-position: left center;
+    margin-bottom: 12px;
+}
+
+.footer-brand p {
+    color: #B8C6D1;
+    font-size: 13px;
+    max-width: 280px;
+}
+
+footer h3 {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.footer-links { list-style: none; }
+
+.footer-links li {
+    margin: 9px 0;
+    color: #B8C6D1;
+    font-size: 13px;
+}
+
+.footer-links a:hover { color: white; }
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.13);
+    padding-top: 20px;
+    text-align: center;
+    color: #AAB8C2;
+    font-size: 12px;
+}
+
+/* WhatsApp */
+
+.whatsapp-float {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #25D366;
+    color: white;
+    font-size: 29px;
+    z-index: 999;
+    box-shadow: 0 5px 20px rgba(0,0,0,.2);
+    transition: .3s;
+}
+
+.whatsapp-float:hover { transform: scale(1.1); }
+
+/* Reveal */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive */
+
+@media(max-width:1000px) {
+    .logo img { width: 220px; }
+    .nav-links { gap: 12px; }
+    .nav-links a { font-size: 11px; }
+    .footer-grid { grid-template-columns: repeat(2,1fr); }
+}
+
+@media(max-width:760px) {
+    .topbar .container { justify-content: center; text-align: center; }
+
+    .navbar { min-height: 78px; }
+    .logo img { width: 195px; height: 72px; }
+
+    .menu-toggle { display: block; }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 20px 5%;
+        background: white;
+        box-shadow: 0 10px 20px rgba(0,0,0,.1);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 17px;
+    }
+
+    .nav-links.active { display: flex; }
+
+    .hero { min-height: 520px; }
+    .hero-content { padding: 80px 0; }
+
+    .intro-grid,
+    .india-grid,
+    .enquiry-grid,
+    .travel-grid { grid-template-columns: 1fr; }
+
+    .intro-image img,
+    .india-image img { height: 300px; }
+
+    .services-grid,
+    .destination-grid { grid-template-columns: repeat(2,1fr); }
+
+    .process-grid { grid-template-columns: repeat(2,1fr); }
+}
+
+@media(max-width:480px) {
+    .container { width: 92%; }
+    .section { padding: 65px 0; }
+
+    .services-grid,
+    .destination-grid,
+    .process-grid,
+    .footer-grid,
+    .form-grid { grid-template-columns: 1fr; }
+
+    .field.full { grid-column: auto; }
+
+    .hero-buttons .btn { width: 100%; }
+
+    .enquiry-form { padding: 22px; }
+
+    .cta h2 { font-size: 28px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Top bar -->
+<div class="topbar">
+    <div class="container">
+        <div>
+            <i class="fas fa-globe"></i>
+            CONNECT FLIGHTS | Your Journey, Our Connection
+        </div>
+
+        <div>
+            <a href="https://wa.me/252619722098" target="_blank" rel="noopener">
+                <i class="fab fa-whatsapp"></i> +252 619 722 098
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Navigation -->
+<header>
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+            <img src="images/img.jpg" alt="CONNECT FLIGHTS">
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="flights.html">Flight Tickets</a></li>
+            <li><a href="visa.html">Visa Services</a></li>
+            <li><a href="medical.html" class="active">Medical Travel</a></li>
+            <li><a href="index.html#services">Our Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+        </ul>
+
+    </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+
+    <i class="fas fa-heartbeat hero-decoration one"></i>
+    <i class="fas fa-plane-departure hero-decoration two"></i>
+
+    <div class="container">
+        <div class="hero-content">
+
+            <div class="hero-label">
+                <i class="fas fa-heart"></i> MEDICAL TRAVEL ASSISTANCE
+            </div>
+
+            <h1>
+                Your Health Journey.<br>
+                <span>Our Travel Support.</span>
+            </h1>
+
+            <p>
+                Planning to travel abroad for medical consultations or
+                treatment? CONNECT FLIGHTS helps patients and their
+                families explore travel arrangements and coordinate
+                travel-related enquiries.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#medical-enquiry" class="btn">
+                    <i class="fas fa-file-medical"></i> Make an Enquiry
+                </a>
+
+                <a href="https://wa.me/252619722098?text=Hello%20CONNECT%20FLIGHTS%2C%20I%20need%20medical%20travel%20assistance."
+                   target="_blank" rel="noopener" class="btn btn-outline">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Us
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Breadcrumb -->
+<div class="breadcrumb">
+    <div class="container">
+        <a href="index.html">Home</a> / Medical Travel
+    </div>
+</div>
+
+<!-- Introduction -->
+<section class="section">
+    <div class="container intro-grid">
+
+        <div class="intro-image reveal">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85"
+                 alt="Healthcare professional in a clinical setting">
+        </div>
+
+        <div class="intro-content reveal">
+
+            <span class="eyebrow">MEDICAL TRAVEL SUPPORT</span>
+
+            <h2>Helping You Prepare for Medical Travel Abroad</h2>
+
+            <p>
+                Patients travelling internationally may need to organise
+                several arrangements, including travel documents,
+                accommodation, transportation and communication with
+                healthcare facilities.
+            </p>
+
+            <p>
+                CONNECT FLIGHTS offers travel-related enquiry and
+                coordination assistance to help patients and accompanying
+                family members prepare for their journeys.
+            </p>
+
+            <ul class="check-list">
+                <li><i class="fas fa-check-circle"></i> Medical travel enquiries</li>
+                <li><i class="fas fa-check-circle"></i> Travel and flight assistance</li>
+                <li><i class="fas fa-check-circle"></i> Visa guidance enquiries</li>
+                <li><i class="fas fa-check-circle"></i> Accommodation enquiries</li>
+                <li><i class="fas fa-check-circle"></i> Patient and family travel support</li>
+            </ul>
+
+            <a href="#medical-enquiry" class="btn">Discuss Your Travel Needs</a>
+
+        </div>
+    </div>
+</section>
+
+<!-- Services -->
+<section class="section services-section">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span>Our Medical Travel Support</span>
+            <h2>Travel Assistance for Patients and Families</h2>
+            <p>We focus on travel-related arrangements that can make an international medical journey easier to plan.</p>
+        </div>
+
+        <div class="services-grid">
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-hospital"></i></div>
+                <h3>Hospital Enquiries</h3>
+                <p>Assistance with initial enquiries about healthcare facilities and the process for contacting them directly.</p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-plane"></i></div>
+                <h3>Flight Arrangements</h3>
+                <p>Flight ticket enquiries and travel planning assistance for patients and accompanying family members.</p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-passport"></i></div>
+                <h3>Medical Visa Guidance</h3>
+                <p>Guidance enquiries about relevant visa requirements and preparation of travel application documents.</p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-hotel"></i></div>
+                <h3>Accommodation Enquiries</h3>
+                <p>Assistance with enquiries about accommodation options near your intended medical destination.</p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-car"></i></div>
+                <h3>Airport Transfers</h3>
+                <p>Travel transportation enquiries for patients and accompanying people arriving at their destination.</p>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-users"></i></div>
+                <h3>Family Travel Support</h3>
+                <p>Travel enquiries for family members and companions who may need to accompany a patient.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- India medical travel -->
+<section class="section india-section">
+    <div class="container india-grid">
+
+        <div class="india-image reveal">
+            <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1000&q=85"
+                 alt="Modern hospital building">
+        </div>
+
+        <div class="india-content reveal">
+
+            <span class="eyebrow" style="color:#FF7880;">MEDICAL TRAVEL DESTINATION</span>
+
+            <h2>Considering Medical Travel to India?</h2>
+
+            <p>
+                India is one destination that international patients
+                consider when exploring healthcare options abroad.
+                Patients may research hospitals, specialists, treatment
+                options and travel arrangements before making a decision.
+            </p>
+
+            <p>
+                CONNECT FLIGHTS can help with travel-related enquiries
+                for people considering a medical visit to India, including
+                travel from Mogadishu and other locations.
+            </p>
+
+            <ul class="check-list">
+                <li><i class="fas fa-check-circle"></i> Travel enquiries to Indian cities</li>
+                <li><i class="fas fa-check-circle"></i> Flight planning assistance</li>
+                <li><i class="fas fa-check-circle"></i> Medical visa guidance enquiries</li>
+                <li><i class="fas fa-check-circle"></i> Accommodation and transport enquiries</li>
+            </ul>
+
+            <a href="#medical-enquiry" class="btn">Enquire About India Travel</a>
+
+        </div>
+    </div>
+</section>
+
+<!-- Destinations -->
+<section class="section">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span>International Destinations</span>
+            <h2>Explore Medical Travel Destinations</h2>
+            <p>Tell us where you are considering travelling. We can discuss your travel-related enquiry.</p>
+        </div>
+
+        <div class="destination-grid">
+
+            <div class="destination-card reveal">
+                <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=80"
+                     alt="India Taj Mahal">
+                <div class="destination-info">
+                    <h3>India</h3>
+                    <p>Medical travel enquiries</p>
+                </div>
+            </div>
+
+            <div class="destination-card reveal">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80"
+                     alt="Dubai skyline">
+                <div class="destination-info">
+                    <h3>United Arab Emirates</h3>
+                    <p>International travel enquiries</p>
+                </div>
+            </div>
+
+            <div class="destination-card reveal">
+                <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=900&q=80"
+                     alt="Istanbul Turkey">
+                <div class="destination-info">
+                    <h3>Turkey</h3>
+                    <p>Medical travel enquiries</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Process -->
+<section class="section process-section">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span>How It Works</span>
+            <h2>Planning Your Medical Journey</h2>
+            <p>A simple process to help you organise your travel-related enquiries.</p>
+        </div>
+
+        <div class="process-grid">
+
+            <div class="process-card reveal">
+                <div class="process-number">01</div>
+                <h3>Share Your Enquiry</h3>
+                <p>Tell us your intended destination and general travel requirements.</p>
+            </div>
+
+            <div class="process-card reveal">
+                <div class="process-number">02</div>
+                <h3>Discuss Arrangements</h3>
+                <p>Discuss flight, visa, accommodation and other travel-related enquiries.</p>
+            </div>
+
+            <div class="process-card reveal">
+                <div class="process-number">03</div>
+                <h3>Contact Healthcare Providers</h3>
+                <p>Discuss medical suitability, treatment options and appointments directly with qualified healthcare providers.</p>
+            </div>
+
+            <div class="process-card reveal">
+                <div class="process-number">04</div>
+                <h3>Prepare Your Travel</h3>
+                <p>Organise the required travel arrangements after receiving the relevant confirmations.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Travel preparation -->
+<section class="section">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span>Travel Preparation</span>
+            <h2>Things to Consider Before Travelling</h2>
+            <p>Advance preparation can help patients and families organise an international medical journey.</p>
+        </div>
+
+        <div class="travel-grid">
+
+            <div class="travel-panel reveal">
+                <h3><i class="fas fa-file-medical" style="color:var(--red)"></i> Medical Preparation</h3>
+                <p>Discuss your medical requirements with your healthcare provider before making travel decisions.</p>
+
+                <ul class="travel-list">
+                    <li><i class="fas fa-check"></i> Obtain medical advice about fitness to travel</li>
+                    <li><i class="fas fa-check"></i> Request relevant medical records and reports</li>
+                    <li><i class="fas fa-check"></i> Confirm appointments with the healthcare facility</li>
+                    <li><i class="fas fa-check"></i> Discuss medication and follow-up requirements</li>
+                    <li><i class="fas fa-check"></i> Understand the proposed treatment arrangements</li>
+                </ul>
+            </div>
+
+            <div class="travel-panel reveal">
+                <h3><i class="fas fa-suitcase-rolling" style="color:var(--red)"></i> Travel Preparation</h3>
+                <p>Check travel requirements and arrangements before departure.</p>
+
+                <ul class="travel-list">
+                    <li><i class="fas fa-check"></i> Check passport and visa requirements</li>
+                    <li><i class="fas fa-check"></i> Review flight and baggage arrangements</li>
+                    <li><i class="fas fa-check"></i> Consider suitable accommodation</li>
+                    <li><i class="fas fa-check"></i> Plan airport transportation</li>
+                    <li><i class="fas fa-check"></i> Arrange travel insurance where appropriate</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="medical-notice">
+            <h3><i class="fas fa-exclamation-triangle"></i> Important Medical Notice</h3>
+            <p>
+                CONNECT FLIGHTS is a travel assistance service, not a
+                hospital, medical clinic or healthcare provider. We do not
+                diagnose conditions, prescribe medication, recommend
+                treatments or determine whether a patient is fit to fly.
+                All medical decisions must be made by qualified healthcare
+                professionals. Emergency medical care should be obtained
+                through local emergency services.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Enquiry form -->
+<section class="section enquiry-section" id="medical-enquiry">
+    <div class="container enquiry-grid">
+
+        <div class="enquiry-content reveal">
+
+            <span class="eyebrow" style="color:#FF7880;">MEDICAL TRAVEL ENQUIRIES</span>
+
+            <h2>Let's Discuss Your Travel Requirements</h2>
+
+            <p>
+                Complete the form to tell us about your intended medical
+                travel. Our WhatsApp enquiry will help us understand
+                the travel assistance you are looking for.
+            </p>
+
+            <ul class="enquiry-points">
+                <li><i class="fas fa-check-circle"></i> Flight enquiries for patients</li>
+                <li><i class="fas fa-check-circle"></i> Medical travel destination enquiries</li>
+                <li><i class="fas fa-check-circle"></i> Visa and accommodation guidance</li>
+                <li><i class="fas fa-check-circle"></i> Travel support for accompanying family members</li>
+            </ul>
+
+            <p style="font-size:13px;margin-top:30px;">
+                <i class="fab fa-whatsapp"></i>
+                WhatsApp: +252 619 722 098
+            </p>
+
+        </div>
+
+        <div class="enquiry-form reveal">
+
+            <h3>Medical Travel Enquiry Form</h3>
+
+            <form id="medicalForm">
+
+                <div class="form-grid">
+
+                    <div class="field">
+                        <label for="fullName">FULL NAME *</label>
+                        <input type="text" id="fullName" placeholder="Your full name" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="phone">PHONE NUMBER *</label>
+                        <input type="tel" id="phone" placeholder="Your phone number" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="origin">CURRENT LOCATION *</label>
+                        <input type="text" id="origin" placeholder="e.g. Mogadishu, Somalia" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="destination">PREFERRED DESTINATION *</label>
+                        <select id="destination" required>
+                            <option value="">Select destination</option>
+                            <option>India</option>
+                            <option>United Arab Emirates</option>
+                            <option>Turkey</option>
+                            <option>Kenya</option>
+                            <option>Other</option>
+                            <option>Not decided yet</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="travellers">NUMBER OF TRAVELLERS</label>
+                        <select id="travellers">
+                            <option>1 person</option>
+                            <option>2 people</option>
+                            <option>3 people</option>
+                            <option>4 people</option>
+                            <option>5 or more people</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="travelDate">EXPECTED TRAVEL DATE</label>
+                        <input type="date" id="travelDate">
+                    </div>
+
+                    <div class="field full">
+                        <label for="supportType">TYPE OF TRAVEL ASSISTANCE REQUIRED *</label>
+                        <select id="supportType" required>
+                            <option value="">Select assistance</option>
+                            <option>Flight ticket enquiries</option>
+                            <option>Medical visa guidance</option>
+                            <option>Accommodation enquiries</option>
+                            <option>Airport transfer enquiries</option>
+                            <option>Hospital contact enquiries</option>
+                            <option>Multiple travel services</option>
+                            <option>General medical travel guidance</option>
+                        </select>
+                    </div>
+
+                    <div class="field full">
+                        <label for="details">ADDITIONAL INFORMATION</label>
+                        <textarea id="details" placeholder="Briefly describe the travel assistance you need. Please do not include private medical records or sensitive personal information."></textarea>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="btn">
+                    <i class="fab fa-whatsapp"></i> Send Medical Travel Enquiry
+                </button>
+
+                <p style="font-size:11px;color:var(--muted);margin-top:12px;">
+                    This form opens WhatsApp with your enquiry details. Do not send medical records, passport numbers or other sensitive documents through this initial form.
+                </p>
+
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span>Frequently Asked Questions</span>
+            <h2>Medical Travel FAQs</h2>
+        </div>
+
+        <div class="faq-list reveal">
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Does CONNECT FLIGHTS provide medical treatment?
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    No. CONNECT FLIGHTS provides travel-related enquiry assistance and coordination guidance. Medical diagnosis, treatment and clinical decisions are handled by qualified healthcare providers.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can you assist patients travelling to India?
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    You can contact us about flight enquiries, medical travel planning, visa guidance and accommodation-related assistance for journeys to India.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can a family member accompany the patient?
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    We can discuss travel enquiries for accompanying family members. Their visa eligibility and travel requirements must be checked with the relevant authorities.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can you guarantee hospital appointments or treatment?
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    No. Appointment availability, medical suitability, treatment recommendations and hospital decisions must be confirmed directly by the healthcare facility.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    How do I start my medical travel enquiry?
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    Complete the enquiry form on this page or contact us directly on WhatsApp at +252 619 722 098.
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+    <div class="container reveal">
+
+        <h2>Planning a Medical Journey Abroad?</h2>
+
+        <p>
+            Start a conversation with CONNECT FLIGHTS about your travel requirements.
+        </p>
+
+        <a href="https://wa.me/252619722098?text=Hello%20CONNECT%20FLIGHTS%2C%20I%20would%20like%20medical%20travel%20assistance."
+           target="_blank" rel="noopener" class="btn">
+            <i class="fab fa-whatsapp"></i> Contact Us on WhatsApp
+        </a>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                    <img src="images/img.jpg" alt="CONNECT FLIGHTS">
+                </a>
+
+                <p>
+                    Connecting people to destinations through travel
+                    enquiries, guidance and assistance.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="flights.html">Flight Tickets</a></li>
+                    <li><a href="visa.html">Visa Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Our Services</h3>
+                <ul class="footer-links">
+                    <li><a href="flights.html">Flight Enquiries</a></li>
+                    <li><a href="visa.html">Visa Assistance</a></li>
+                    <li><a href="medical.html">Medical Travel</a></li>
+                    <li><a href="contact.html">Travel Support</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Contact Information</h3>
+                <ul class="footer-links">
+                    <li><i class="fab fa-whatsapp"></i> +252 619 722 098</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Mogadishu, Somalia</li>
+                    <li>
+                        <a href="https://wa.me/252619722098" target="_blank" rel="noopener">
+                            Chat on WhatsApp
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            &copy; <span id="year"></span> CONNECT FLIGHTS. All Rights Reserved.
+        </div>
+
+    </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/252619722098?text=Hello%20CONNECT%20FLIGHTS"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contact CONNECT FLIGHTS on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+// Mobile navigation
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+
+    const icon = menuToggle.querySelector('i');
+    icon.classList.toggle('fa-bars');
+    icon.classList.toggle('fa-times');
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+
+        const icon = menuToggle.querySelector('i');
+        icon.classList.add('fa-bars');
+        icon.classList.remove('fa-times');
+    });
+});
+
+// Medical enquiry form
+const medicalForm = document.getElementById('medicalForm');
+const travelDate = document.getElementById('travelDate');
+
+const today = new Date();
+const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
+    .toISOString().split('T')[0];
+
+travelDate.min = localToday;
+
+medicalForm.addEventListener('submit', function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById('fullName').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const origin = document.getElementById('origin').value.trim();
+    const destination = document.getElementById('destination').value;
+    const travellers = document.getElementById('travellers').value;
+    const date = travelDate.value || 'Not specified';
+    const supportType = document.getElementById('supportType').value;
+    const details = document.getElementById('details').value.trim() || 'No additional information provided';
+
+    const message =
+`Hello CONNECT FLIGHTS,
+
+I would like to make a medical travel enquiry.
+
+Full Name: ${name}
+Phone Number: ${phone}
+Current Location: ${origin}
+Preferred Destination: ${destination}
+Number of Travellers: ${travellers}
+Expected Travel Date: ${date}
+Assistance Required: ${supportType}
+
+Additional Information:
+${details}
+
+Please contact me to discuss my travel requirements.
+
+Thank you.`;
+
+    const whatsappURL =
+        'https://wa.me/252619722098?text=' + encodeURIComponent(message);
+
+    window.open(whatsappURL, '_blank', 'noopener');
+});
+
+// FAQ accordion
+document.querySelectorAll('.faq-question').forEach(question => {
+    question.addEventListener('click', () => {
+        const item = question.parentElement;
+        item.classList.toggle('active');
+    });
+});
+
+// Scroll reveal animation
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(element => {
+    observer.observe(element);
+});
+
+// Dynamic year
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

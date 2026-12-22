@@ -1,0 +1,1543 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact CONNECT FLIGHTS for international and domestic flight ticket enquiries from Mogadishu, Somalia.">
+<title>Flight Tickets | CONNECT FLIGHTS</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+:root {
+    --red:#D62832;
+    --dark-red:#B91F29;
+    --navy:#073247;
+    --blue:#155E85;
+    --light:#F5F8FB;
+    --white:#FFFFFF;
+    --text:#334155;
+    --muted:#64748B;
+    --border:#E2E8F0;
+    --shadow:0 15px 40px rgba(7,50,71,.09);
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+    font-family:'DM Sans',sans-serif;
+    color:var(--text);
+    line-height:1.7;
+    background:white;
+    overflow-x:hidden;
+}
+
+h1,h2,h3,h4 {
+    font-family:'Manrope',sans-serif;
+    color:var(--navy);
+    line-height:1.25;
+}
+
+a { text-decoration:none; color:inherit; }
+
+button,input,select { font:inherit; }
+
+.container {
+    width:min(1160px,90%);
+    margin:auto;
+}
+
+.section { padding:85px 0; }
+
+.section-heading {
+    max-width:700px;
+    text-align:center;
+    margin:0 auto 45px;
+}
+
+.section-heading span,
+.eyebrow {
+    color:var(--red);
+    font-weight:800;
+    font-size:12px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.section-heading h2 {
+    font-size:clamp(28px,4vw,40px);
+    margin:12px 0;
+}
+
+.section-heading p { color:var(--muted); }
+
+.btn {
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    padding:13px 22px;
+    background:var(--red);
+    color:white;
+    border:0;
+    border-radius:7px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover {
+    background:var(--dark-red);
+    transform:translateY(-3px);
+}
+
+.btn-outline {
+    background:transparent;
+    border:1px solid white;
+    color:white;
+}
+
+.btn-outline:hover {
+    background:white;
+    color:var(--navy);
+}
+
+/* Top bar */
+
+.topbar {
+    background:var(--navy);
+    color:white;
+    padding:8px 0;
+    font-size:13px;
+}
+
+.topbar .container {
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+    align-items:center;
+}
+
+.topbar a { color:white; }
+
+/* Navigation */
+
+header {
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:white;
+    box-shadow:0 3px 20px rgba(0,0,0,.06);
+}
+
+.navbar {
+    min-height:105px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:25px;
+}
+
+.logo img {
+    width:290px;
+    height:100px;
+    object-fit:contain;
+    object-position:left center;
+}
+
+.nav-links {
+    display:flex;
+    align-items:center;
+    gap:23px;
+    list-style:none;
+}
+
+.nav-links a {
+    color:var(--navy);
+    font-size:13px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.current { color:var(--red); }
+
+.nav-cta {
+    background:var(--red);
+    color:white !important;
+    padding:11px 17px;
+    border-radius:6px;
+}
+
+.menu-toggle {
+    display:none;
+    border:0;
+    background:none;
+    font-size:25px;
+    color:var(--navy);
+    cursor:pointer;
+}
+
+/* Hero */
+
+.hero {
+    min-height:490px;
+    position:relative;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+    color:white;
+    background:
+      linear-gradient(90deg,rgba(4,30,48,.94),rgba(4,30,48,.55)),
+      url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1900&q=85')
+      center/cover;
+}
+
+.hero-content {
+    max-width:720px;
+    position:relative;
+    z-index:3;
+    padding:90px 0 125px;
+    animation:fadeUp 1s ease both;
+}
+
+.hero-label {
+    display:inline-block;
+    padding:7px 14px;
+    border:1px solid rgba(255,255,255,.3);
+    background:rgba(255,255,255,.12);
+    border-radius:30px;
+    font-size:12px;
+    font-weight:700;
+    margin-bottom:22px;
+}
+
+.hero h1 {
+    color:white;
+    font-size:clamp(39px,6vw,62px);
+    margin-bottom:18px;
+}
+
+.hero h1 span { color:#FF6570; }
+
+.hero p {
+    max-width:590px;
+    color:rgba(255,255,255,.85);
+    font-size:16px;
+    margin-bottom:28px;
+}
+
+.hero-buttons {
+    display:flex;
+    gap:13px;
+    flex-wrap:wrap;
+}
+
+/* Airplane animation */
+
+.flight-animation {
+    position:absolute;
+    width:100%;
+    height:120px;
+    bottom:20px;
+    overflow:hidden;
+    pointer-events:none;
+}
+
+.airplane {
+    position:absolute;
+    left:-120px;
+    top:35px;
+    color:white;
+    font-size:50px;
+    transform:rotate(-8deg);
+    animation:flyPlane 17s linear infinite;
+    filter:drop-shadow(0 5px 7px rgba(0,0,0,.3));
+}
+
+.flight-trail {
+    position:absolute;
+    top:65px;
+    left:-100%;
+    width:100%;
+    height:2px;
+    background:linear-gradient(90deg,transparent,rgba(255,255,255,.7),transparent);
+    animation:trail 17s linear infinite;
+}
+
+@keyframes flyPlane {
+    0% { left:-120px; }
+    100% { left:110%; }
+}
+
+@keyframes trail {
+    0% { left:-100%; }
+    100% { left:100%; }
+}
+
+@keyframes fadeUp {
+    from { opacity:0; transform:translateY(25px); }
+    to { opacity:1; transform:translateY(0); }
+}
+
+/* Booking section */
+
+.booking-section {
+    margin-top:-65px;
+    position:relative;
+    z-index:5;
+}
+
+.booking-card {
+    background:white;
+    padding:32px;
+    border-radius:12px;
+    box-shadow:var(--shadow);
+}
+
+.booking-heading {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.booking-heading h2 { font-size:23px; }
+
+.trip-types {
+    display:flex;
+    gap:18px;
+    font-size:13px;
+    font-weight:700;
+}
+
+.trip-types label { cursor:pointer; }
+
+.booking-grid {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:17px;
+}
+
+.field {
+    display:flex;
+    flex-direction:column;
+    gap:7px;
+}
+
+.field label {
+    color:var(--navy);
+    font-size:12px;
+    font-weight:800;
+}
+
+.field input,
+.field select {
+    width:100%;
+    min-height:47px;
+    padding:11px;
+    border:1px solid var(--border);
+    border-radius:6px;
+    outline:none;
+    color:var(--text);
+    background:white;
+}
+
+.field input:focus,
+.field select:focus { border-color:var(--blue); }
+
+.field input:disabled { background:#F1F5F9; }
+
+.submit-field {
+    display:flex;
+    align-items:end;
+}
+
+.submit-field button {
+    width:100%;
+    min-height:47px;
+}
+
+/* Information strip */
+
+.info-strip {
+    background:var(--light);
+    padding:35px 0;
+    margin-top:55px;
+}
+
+.info-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.info-item {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:14px;
+}
+
+.info-item i {
+    font-size:27px;
+    color:var(--red);
+}
+
+.info-item strong {
+    display:block;
+    color:var(--navy);
+    font-size:14px;
+}
+
+.info-item small {
+    display:block;
+    color:var(--muted);
+    font-size:12px;
+}
+
+/* Airport feature */
+
+.airport-section {
+    background:var(--navy);
+    color:white;
+}
+
+.airport-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.airport-image img {
+    width:100%;
+    height:380px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.airport-content .eyebrow { color:#FF7880; }
+
+.airport-content h2 {
+    color:white;
+    font-size:36px;
+    margin:14px 0;
+}
+
+.airport-content p {
+    color:rgba(255,255,255,.8);
+    margin-bottom:16px;
+}
+
+.airport-details {
+    border-top:1px solid rgba(255,255,255,.2);
+    padding-top:18px;
+    margin-top:20px;
+}
+
+.airport-details div {
+    margin:9px 0;
+    font-size:14px;
+}
+
+.airport-details i {
+    color:#FF7880;
+    width:25px;
+}
+
+/* Destinations */
+
+.destination-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.destination-card {
+    height:300px;
+    border-radius:10px;
+    overflow:hidden;
+    position:relative;
+}
+
+.destination-card img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.destination-card:hover img { transform:scale(1.08); }
+
+.destination-card:after {
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(transparent,rgba(0,0,0,.8));
+}
+
+.destination-info {
+    position:absolute;
+    bottom:22px;
+    left:22px;
+    z-index:2;
+    color:white;
+}
+
+.destination-info h3 {
+    color:white;
+    font-size:23px;
+}
+
+.destination-info p {
+    color:rgba(255,255,255,.85);
+    font-size:13px;
+}
+
+/* Travel information */
+
+.travel-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.travel-card {
+    border:1px solid var(--border);
+    padding:28px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.travel-card:hover {
+    transform:translateY(-7px);
+    box-shadow:var(--shadow);
+    border-color:transparent;
+}
+
+.travel-icon {
+    width:55px;
+    height:55px;
+    display:grid;
+    place-items:center;
+    border-radius:10px;
+    background:#FFF0F1;
+    color:var(--red);
+    font-size:23px;
+    margin-bottom:17px;
+}
+
+.travel-card h3 {
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.travel-card p {
+    color:var(--muted);
+    font-size:14px;
+}
+
+/* Process */
+
+.process-section { background:var(--light); }
+
+.process-grid {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.process-card {
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:10px;
+}
+
+.process-number {
+    width:48px;
+    height:48px;
+    display:grid;
+    place-items:center;
+    background:var(--red);
+    color:white;
+    border-radius:50%;
+    font-weight:800;
+    margin:0 auto 17px;
+}
+
+.process-card h3 {
+    font-size:16px;
+    margin-bottom:9px;
+}
+
+.process-card p {
+    color:var(--muted);
+    font-size:13px;
+}
+
+/* FAQ */
+
+.faq-list {
+    max-width:820px;
+    margin:auto;
+}
+
+.faq-item { border-bottom:1px solid var(--border); }
+
+.faq-question {
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+    border:0;
+    background:none;
+    text-align:left;
+    color:var(--navy);
+    font-weight:800;
+    cursor:pointer;
+}
+
+.faq-answer {
+    display:none;
+    padding:0 0 20px;
+    color:var(--muted);
+    font-size:14px;
+}
+
+.faq-item.active .faq-answer { display:block; }
+
+.faq-item.active .faq-question i { transform:rotate(180deg); }
+
+/* CTA */
+
+.cta {
+    background:linear-gradient(110deg,var(--red),var(--dark-red));
+    padding:65px 0;
+    text-align:center;
+    color:white;
+}
+
+.cta h2 {
+    color:white;
+    font-size:35px;
+    margin-bottom:12px;
+}
+
+.cta p {
+    color:rgba(255,255,255,.88);
+    margin-bottom:25px;
+}
+
+.cta .btn {
+    background:white;
+    color:var(--red);
+}
+
+/* Footer */
+
+footer {
+    background:#041F2E;
+    color:white;
+    padding:60px 0 20px;
+}
+
+.footer-grid {
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr 1fr;
+    gap:35px;
+    margin-bottom:40px;
+}
+
+.footer-logo img {
+    width:270px;
+    height:105px;
+    object-fit:contain;
+    object-position:left center;
+    margin-bottom:12px;
+}
+
+.footer-brand p {
+    max-width:280px;
+    color:#B8C6D1;
+    font-size:13px;
+}
+
+footer h3 {
+    color:white;
+    font-size:16px;
+    margin-bottom:18px;
+}
+
+.footer-links { list-style:none; }
+
+.footer-links li {
+    margin:9px 0;
+    color:#B8C6D1;
+    font-size:13px;
+}
+
+.footer-links a:hover { color:white; }
+
+.footer-bottom {
+    border-top:1px solid rgba(255,255,255,.13);
+    padding-top:20px;
+    text-align:center;
+    color:#AAB8C2;
+    font-size:12px;
+}
+
+/* WhatsApp */
+
+.whatsapp-float {
+    position:fixed;
+    right:22px;
+    bottom:22px;
+    width:58px;
+    height:58px;
+    display:grid;
+    place-items:center;
+    border-radius:50%;
+    background:#25D366;
+    color:white;
+    font-size:29px;
+    z-index:999;
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+    transition:.3s;
+}
+
+.whatsapp-float:hover { transform:scale(1.1); }
+
+/* Reveal animations */
+
+.reveal {
+    opacity:0;
+    transform:translateY(25px);
+    transition:opacity .7s ease,transform .7s ease;
+}
+
+.reveal.visible {
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* Responsive */
+
+@media(max-width:1000px) {
+    .logo img { width:220px; }
+
+    .nav-links { gap:12px; }
+
+    .nav-links a { font-size:11px; }
+
+    .booking-grid { grid-template-columns:repeat(2,1fr); }
+
+    .footer-grid { grid-template-columns:repeat(2,1fr); }
+}
+
+@media(max-width:760px) {
+    .topbar .container { justify-content:center; text-align:center; }
+    .topbar .social { display:none; }
+
+    .navbar { min-height:78px; }
+
+    .logo img {
+        width:195px;
+        height:72px;
+    }
+
+    .menu-toggle { display:block; }
+
+    .nav-links {
+        display:none;
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:white;
+        padding:20px 5%;
+        flex-direction:column;
+        align-items:flex-start;
+        box-shadow:0 10px 20px rgba(0,0,0,.1);
+        gap:17px;
+    }
+
+    .nav-links.active { display:flex; }
+
+    .hero { min-height:500px; }
+
+    .hero-content { padding:80px 0 120px; }
+
+    .booking-heading {
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .booking-grid { grid-template-columns:1fr; }
+
+    .info-grid { grid-template-columns:1fr; }
+
+    .airport-grid,
+    .destination-grid,
+    .travel-grid { grid-template-columns:1fr; }
+
+    .airport-image img { height:290px; }
+
+    .process-grid { grid-template-columns:repeat(2,1fr); }
+
+    .footer-grid { grid-template-columns:1fr 1fr; }
+}
+
+@media(max-width:480px) {
+    .container { width:92%; }
+
+    .section { padding:65px 0; }
+
+    .booking-card { padding:20px; }
+
+    .process-grid,
+    .footer-grid { grid-template-columns:1fr; }
+
+    .hero-buttons .btn { width:100%; }
+
+    .cta h2 { font-size:28px; }
+
+    .airport-content h2 { font-size:29px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <div class="container">
+        <div><i class="fas fa-plane-departure"></i> Your Journey Begins Here</div>
+        <div class="social">
+            <a href="https://wa.me/252619722098" target="_blank" rel="noopener">
+                <i class="fab fa-whatsapp"></i> +252 619 722 098
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+            <img src="images/img.jpg" alt="CONNECT FLIGHTS Logo">
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="flights.html" class="current">Flight Tickets</a></li>
+            <li><a href="visa.html">Visa Services</a></li>
+            <li><a href="medical.html">Medical Travel</a></li>
+            <li><a href="index.html#services">Our Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+        </ul>
+
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+
+            <div class="hero-label">
+                <i class="fas fa-plane"></i> FLIGHT TICKET ENQUIRIES
+            </div>
+
+            <h1>
+                Your Journey.<br>
+                <span>Our Connection.</span>
+            </h1>
+
+            <p>
+                Planning your next trip? Tell us where you want to travel.
+                CONNECT FLIGHTS is here to assist with your flight enquiries
+                and help you explore travel options.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#flight-enquiry" class="btn">
+                    <i class="fas fa-search"></i> Enquire About Flights
+                </a>
+
+                <a href="https://wa.me/252619722098?text=Hello%20CONNECT%20FLIGHTS%2C%20I%20need%20flight%20assistance."
+                   class="btn btn-outline" target="_blank" rel="noopener">
+                    <i class="fab fa-whatsapp"></i> Talk to Us
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="flight-animation">
+        <div class="flight-trail"></div>
+        <i class="fas fa-plane airplane"></i>
+    </div>
+</section>
+
+<!-- FLIGHT ENQUIRY FORM -->
+<section class="booking-section" id="flight-enquiry">
+    <div class="container">
+        <div class="booking-card">
+
+            <div class="booking-heading">
+                <h2><i class="fas fa-plane-departure" style="color:var(--red)"></i> Find Your Flight Options</h2>
+
+                <div class="trip-types">
+                    <label>
+                        <input type="radio" name="tripType" value="One way" checked>
+                        One Way
+                    </label>
+
+                    <label>
+                        <input type="radio" name="tripType" value="Return">
+                        Return
+                    </label>
+                </div>
+            </div>
+
+            <form id="flightForm">
+                <div class="booking-grid">
+
+                    <div class="field">
+                        <label for="from">DEPARTURE CITY / AIRPORT</label>
+                        <select id="from" required>
+                            <option value="">Select departure</option>
+                            <option>Aden Adde International Airport, Mogadishu, Somalia (MGQ)</option>
+                            <option>Hargeisa, Somalia (HGA)</option>
+                            <option>Garowe, Somalia (GGR)</option>
+                            <option>Galkayo, Somalia (GLK)</option>
+                            <option>Bossaso, Somalia (BSA)</option>
+                            <option>Hyderabad, India (HYD)</option>
+                            <option>Nairobi, Kenya (NBO)</option>
+                            <option>Dubai, UAE (DXB)</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="to">DESTINATION</label>
+                        <select id="to" required>
+                            <option value="">Select destination</option>
+                            <option>Aden Adde International Airport, Mogadishu, Somalia (MGQ)</option>
+                            <option>Hyderabad, India (HYD)</option>
+                            <option>Delhi, India (DEL)</option>
+                            <option>Mumbai, India (BOM)</option>
+                            <option>Dubai, UAE (DXB)</option>
+                            <option>Doha, Qatar (DOH)</option>
+                            <option>Istanbul, Turkey (IST)</option>
+                            <option>Nairobi, Kenya (NBO)</option>
+                            <option>Addis Ababa, Ethiopia (ADD)</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="departure">DEPARTURE DATE</label>
+                        <input type="date" id="departure" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="returnDate">RETURN DATE</label>
+                        <input type="date" id="returnDate" disabled>
+                    </div>
+
+                    <div class="field">
+                        <label for="adults">ADULT PASSENGERS</label>
+                        <select id="adults">
+                            <option value="1">1 Adult</option>
+                            <option value="2">2 Adults</option>
+                            <option value="3">3 Adults</option>
+                            <option value="4">4 Adults</option>
+                            <option value="5">5 Adults</option>
+                            <option value="6">6 Adults</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="children">CHILDREN</label>
+                        <select id="children">
+                            <option value="0">0 Children</option>
+                            <option value="1">1 Child</option>
+                            <option value="2">2 Children</option>
+                            <option value="3">3 Children</option>
+                            <option value="4">4 Children</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="infants">INFANTS</label>
+                        <select id="infants">
+                            <option value="0">0 Infants</option>
+                            <option value="1">1 Infant</option>
+                            <option value="2">2 Infants</option>
+                            <option value="3">3 Infants</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="cabin">CABIN CLASS</label>
+                        <select id="cabin">
+                            <option>Economy</option>
+                            <option>Premium Economy</option>
+                            <option>Business Class</option>
+                            <option>First Class</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="name">YOUR FULL NAME</label>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="phone">PHONE NUMBER</label>
+                        <input type="tel" id="phone" placeholder="Enter phone number" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">EMAIL ADDRESS (OPTIONAL)</label>
+                        <input type="email" id="email" placeholder="Enter your email">
+                    </div>
+
+                    <div class="submit-field">
+                        <button type="submit" class="btn">
+                            <i class="fab fa-whatsapp"></i> Submit Enquiry
+                        </button>
+                    </div>
+
+                </div>
+            </form>
+
+        </div>
+    </div>
+</section>
+
+<!-- INFORMATION STRIP -->
+<section class="info-strip">
+    <div class="container info-grid">
+
+        <div class="info-item">
+            <i class="fas fa-plane-departure"></i>
+            <div>
+                <strong>International Travel</strong>
+                <small>Explore travel routes worldwide</small>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <i class="fas fa-route"></i>
+            <div>
+                <strong>Travel Guidance</strong>
+                <small>Assistance with your journey</small>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <i class="fas fa-headset"></i>
+            <div>
+                <strong>Personal Assistance</strong>
+                <small>Speak directly with our team</small>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- MOGADISHU AIRPORT -->
+<section class="section airport-section">
+    <div class="container airport-grid">
+
+        <div class="airport-image reveal">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1000&q=85"
+                 alt="Passenger aircraft representing international travel">
+        </div>
+
+        <div class="airport-content reveal">
+
+            <span class="eyebrow">TRAVEL FROM SOMALIA</span>
+
+            <h2>Aden Adde International Airport</h2>
+
+            <p>
+                Aden Adde International Airport (MGQ), located in Mogadishu,
+                is an important gateway for passengers travelling from
+                Somalia to regional and international destinations.
+            </p>
+
+            <p>
+                Whether you are travelling for education, business,
+                family visits, tourism or medical purposes, contact
+                CONNECT FLIGHTS with your travel requirements.
+            </p>
+
+            <div class="airport-details">
+                <div><i class="fas fa-map-marker-alt"></i> Mogadishu, Somalia</div>
+                <div><i class="fas fa-plane"></i> Airport code: MGQ</div>
+                <div><i class="fas fa-globe-africa"></i> International travel gateway</div>
+            </div>
+
+            <br>
+
+            <a href="#flight-enquiry" class="btn">
+                Enquire From Mogadishu <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- POPULAR DESTINATIONS -->
+<section class="section">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span>Explore The World</span>
+            <h2>Popular Travel Destinations</h2>
+            <p>
+                Tell us which destination you have in mind.
+                We can discuss your preferred travel route.
+            </p>
+        </div>
+
+        <div class="destination-grid">
+
+            <div class="destination-card reveal">
+                <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=80"
+                     alt="India Taj Mahal">
+                <div class="destination-info">
+                    <h3>India</h3>
+                    <p>Education, tourism and medical travel</p>
+                </div>
+            </div>
+
+            <div class="destination-card reveal">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80"
+                     alt="Dubai skyline">
+                <div class="destination-info">
+                    <h3>Dubai</h3>
+                    <p>Business, leisure and international travel</p>
+                </div>
+            </div>
+
+            <div class="destination-card reveal">
+                <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=900&q=80"
+                     alt="Istanbul city">
+                <div class="destination-info">
+                    <h3>Istanbul</h3>
+                    <p>Explore travel opportunities in Turkey</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- TRAVEL GUIDANCE -->
+<section class="section" style="background:var(--light)">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span>Before You Travel</span>
+            <h2>Prepare For Your Journey</h2>
+            <p>A little preparation can make your travel planning easier.</p>
+        </div>
+
+        <div class="travel-grid">
+
+            <div class="travel-card reveal">
+                <div class="travel-icon"><i class="fas fa-passport"></i></div>
+                <h3>Travel Documents</h3>
+                <p>
+                    Check that your passport and other required travel
+                    documents meet the requirements of your destination.
+                </p>
+            </div>
+
+            <div class="travel-card reveal">
+                <div class="travel-icon"><i class="fas fa-calendar-alt"></i></div>
+                <h3>Travel Dates</h3>
+                <p>
+                    Share your preferred departure and return dates
+                    so your flight enquiry can be reviewed.
+                </p>
+            </div>
+
+            <div class="travel-card reveal">
+                <div class="travel-icon"><i class="fas fa-suitcase"></i></div>
+                <h3>Baggage Information</h3>
+                <p>
+                    Check baggage allowances and airline conditions
+                    before confirming your travel arrangements.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section process-section">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span>Our Enquiry Process</span>
+            <h2>How To Make A Flight Enquiry</h2>
+            <p>Four simple steps to get started with your travel request.</p>
+        </div>
+
+        <div class="process-grid">
+
+            <div class="process-card reveal">
+                <div class="process-number">01</div>
+                <h3>Complete The Form</h3>
+                <p>Provide your departure, destination and travel dates.</p>
+            </div>
+
+            <div class="process-card reveal">
+                <div class="process-number">02</div>
+                <h3>Send Your Request</h3>
+                <p>Your enquiry opens in WhatsApp for you to send.</p>
+            </div>
+
+            <div class="process-card reveal">
+                <div class="process-number">03</div>
+                <h3>Discuss Options</h3>
+                <p>Discuss your requirements and available travel options with us.</p>
+            </div>
+
+            <div class="process-card reveal">
+                <div class="process-number">04</div>
+                <h3>Review Confirmation</h3>
+                <p>Review the details and conditions before making a booking.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span>Flight Ticket Questions</span>
+            <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list reveal">
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can I enquire about flights from Mogadishu?
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    Yes. Select Aden Adde International Airport (MGQ)
+                    as your departure airport in the enquiry form.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can I request a return flight?
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    Yes. Select the return option and provide your
+                    preferred departure and return dates.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can I enquire for several passengers?
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    Yes. The form allows you to specify adults,
+                    children and infants travelling with you.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Does submitting the form confirm my ticket?
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    No. The form sends a flight enquiry through WhatsApp.
+                    It does not issue a ticket or confirm availability.
+                    Booking and payment arrangements must be confirmed separately.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    How can I contact CONNECT FLIGHTS?
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    Contact us through WhatsApp at +252 619 722 098.
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta">
+    <div class="container reveal">
+        <h2>Where Would You Like To Travel?</h2>
+        <p>Send us your flight enquiry and let's discuss your journey.</p>
+
+        <a href="https://wa.me/252619722098?text=Hello%20CONNECT%20FLIGHTS%2C%20I%20would%20like%20to%20enquire%20about%20a%20flight."
+           target="_blank" rel="noopener" class="btn">
+            <i class="fab fa-whatsapp"></i> Enquire Through WhatsApp
+        </a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                    <img src="images/img.jpg" alt="CONNECT FLIGHTS Logo">
+                </a>
+
+                <p>
+                    Connecting people to destinations through travel
+                    enquiries, guidance and assistance.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="flights.html">Flight Tickets</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Our Services</h3>
+                <ul class="footer-links">
+                    <li><a href="visa.html">Visa Assistance</a></li>
+                    <li><a href="medical.html">Medical Travel</a></li>
+                    <li><a href="index.html#services">Travel Support</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+                <ul class="footer-links">
+                    <li><i class="fab fa-whatsapp"></i> +252 619 722 098</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Mogadishu, Somalia</li>
+                    <li>
+                        <a href="https://wa.me/252619722098" target="_blank" rel="noopener">
+                            Chat with us on WhatsApp
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            &copy; <span id="year"></span> CONNECT FLIGHTS. All Rights Reserved.
+        </div>
+
+    </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/252619722098?text=Hello%20CONNECT%20FLIGHTS"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contact CONNECT FLIGHTS on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+// Mobile navigation
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+
+    const icon = menuToggle.querySelector('i');
+    icon.classList.toggle('fa-bars');
+    icon.classList.toggle('fa-times');
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+
+        const icon = menuToggle.querySelector('i');
+        icon.classList.add('fa-bars');
+        icon.classList.remove('fa-times');
+    });
+});
+
+// Date validation
+const departureInput = document.getElementById('departure');
+const returnInput = document.getElementById('returnDate');
+
+const today = new Date();
+const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
+    .toISOString().split('T')[0];
+
+departureInput.min = localToday;
+returnInput.min = localToday;
+
+departureInput.addEventListener('change', () => {
+    returnInput.min = departureInput.value;
+
+    if (returnInput.value && returnInput.value < departureInput.value) {
+        returnInput.value = '';
+    }
+});
+
+// One-way and return selection
+document.querySelectorAll('input[name="tripType"]').forEach(radio => {
+    radio.addEventListener('change', () => {
+        const isReturn = document.querySelector(
+            'input[name="tripType"]:checked'
+        ).value === 'Return';
+
+        returnInput.disabled = !isReturn;
+        returnInput.required = isReturn;
+
+        if (!isReturn) {
+            returnInput.value = '';
+        }
+    });
+});
+
+// Submit flight enquiry to WhatsApp
+document.getElementById('flightForm').addEventListener('submit', function(event) {
+    event.preventDefault();
+
+    const tripType = document.querySelector(
+        'input[name="tripType"]:checked'
+    ).value;
+
+    const from = document.getElementById('from').value;
+    const to = document.getElementById('to').value;
+    const departure = departureInput.value;
+    const returnDate = returnInput.value;
+
+    const adults = document.getElementById('adults').value;
+    const children = document.getElementById('children').value;
+    const infants = document.getElementById('infants').value;
+    const cabin = document.getElementById('cabin').value;
+
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const email = document.getElementById('email').value.trim();
+
+    if (from === to) {
+        alert('Departure and destination cannot be the same.');
+        return;
+    }
+
+    if (tripType === 'Return' && returnDate < departure) {
+        alert('Return date cannot be earlier than departure date.');
+        return;
+    }
+
+    const message =
+`Hello CONNECT FLIGHTS,
+
+I would like to make a flight ticket enquiry.
+
+PASSENGER DETAILS
+Full name: ${name}
+Phone: ${phone}
+Email: ${email || 'Not provided'}
+
+FLIGHT DETAILS
+Trip type: ${tripType}
+Departure: ${from}
+Destination: ${to}
+Departure date: ${departure}
+Return date: ${tripType === 'Return' ? returnDate : 'Not applicable'}
+
+PASSENGERS
+Adults: ${adults}
+Children: ${children}
+Infants: ${infants}
+
+Cabin class: ${cabin}
+
+Please assist me with available flight options and the next steps.
+
+Thank you.`;
+
+    const whatsappURL =
+        'https://wa.me/252619722098?text=' + encodeURIComponent(message);
+
+    window.open(whatsappURL, '_blank', 'noopener');
+});
+
+// FAQ accordion
+document.querySelectorAll('.faq-question').forEach(question => {
+    question.addEventListener('click', () => {
+        question.parentElement.classList.toggle('active');
+    });
+});
+
+// Scroll reveal
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+        }
+    });
+}, {threshold:0.12});
+
+document.querySelectorAll('.reveal').forEach(element => {
+    observer.observe(element);
+});
+
+// Dynamic year
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
